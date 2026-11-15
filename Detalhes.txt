@@ -1,0 +1,2 @@
+Este é um repositório para guardar os arquivos de exercícios Java.
+Todos eles são do curso Linguagem de programação e Orientação a objetos de java Do Nélio Alves
